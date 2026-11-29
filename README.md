@@ -352,3 +352,14 @@ No study outcomes or performance claims have been added.
 
 The source snapshot supplied no repository-level license. This release does not
 invent a blanket license or expand third-party rights. See [NOTICE](NOTICE.md).
+
+## Related Projects
+
+Part of the open-source HCI, AI agent & systems research portfolio by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
+
+- [TraceFork](https://github.com/yuzhang-zhong/TraceFork) — EMNLP 2026 System Demo: Interactive branching-tree inspector for GUI & web agent trajectory comparison.
+- [RobotLearnLab](https://github.com/yuzhang-zhong/RobotLearnLab) — CMU LearnLab CTAT + LLM intelligent tutoring system for humanoid robot fall diagnosis & recovery.
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — Evidence-informed 18-chapter handbook & searchable app for interpersonal relationships and communication.
+- [runbookpilot](https://github.com/yuzhang-zhong/runbookpilot) — Safety-gated Qwen + MCP AI SRE incident investigation and human-approved remediation console.
+
+> AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.

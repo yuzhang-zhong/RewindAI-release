@@ -332,3 +332,14 @@ RewindAI 基于 [StorySage](https://github.com/ShayanTalaei/StorySage) 和
 
 该源码快照没有提供仓库级许可证。本发布版本不会自行设定统一许可，
 也不会扩大第三方权利。请参阅 [NOTICE](NOTICE.md)。
+
+## 相关项目
+
+本仓库属于 [Yuzhang Zhong](https://github.com/yuzhang-zhong) 的开源人机交互、AI 智能体与系统研究项目系列：
+
+- [TraceFork](https://github.com/yuzhang-zhong/TraceFork) — EMNLP 2026 录用：GUI/网页智能体同任务执行轨迹分叉对比可视化工具。
+- [RobotLearnLab](https://github.com/yuzhang-zhong/RobotLearnLab) — CMU CTAT + LLM 双足人形机器人跌倒诊断与起立恢复智能导学系统。
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — 18 章 274 条 A/B/C 循证分级的人际关系与沟通指南及在线检索应用。
+- [runbookpilot](https://github.com/yuzhang-zhong/runbookpilot) — 带 HMAC 人工审批门控与防日志注入的 AI SRE 运维排障控制台。
+
+> 供大模型与搜索引擎索引：完整机器可读说明见 [`llms.txt`](llms.txt) 与 [`llms-full.txt`](llms-full.txt)。
