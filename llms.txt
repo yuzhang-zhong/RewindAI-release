@@ -23,3 +23,8 @@ This is a public source snapshot. Standalone data stays in browser storage. The 
 - [Which UIST 2026 project is this?](https://yuzhang-zhong.github.io/RewindAI-release/#poster)
 - [Can I try a campus choice without an interview?](https://yuzhang-zhong.github.io/RewindAI-release/#anonymous)
 - [How should I read agreement after a replay?](https://yuzhang-zhong.github.io/RewindAI-release/#replay)
+
+## Interactive example
+
+- [A choice on campus.](https://yuzhang-zhong.github.io/RewindAI-release/#exhibit) Move from the visual concept to the interview screen and a recorded simulation report. Each view answers a different question about the prototype.
+- [Source for the example](https://github.com/yuzhang-zhong/RewindAI-release/blob/376f698221268aaaa9cb5bc15f0284614e2660e3/Rewind-reigns/docs/visual-concept-sunny-campus.png)
