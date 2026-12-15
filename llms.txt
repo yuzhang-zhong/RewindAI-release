@@ -1,0 +1,17 @@
+# RewindAI
+
+> RewindAI is a UIST 2026 poster research prototype. It turns life-story interviews into an editable biography, relationship graph and mental model, then uses a campus simulation to support reflection on social choices.
+> RewindAI 是 UIST 2026 海报研究原型。它根据人生访谈起草个人传记、关系图谱和心智模型，允许本人检查与修订，再通过校园情境模拟回看自己的社交选择。
+
+## Guides
+
+- [Can you edit what an AI clone assumes about you?](https://yuzhang-zhong.github.io/RewindAI-release/)
+- [AI 分身怎样让人检查和修改它对自己的理解？](https://yuzhang-zhong.github.io/RewindAI-release/zh/)
+- [GitHub README](https://github.com/yuzhang-zhong/RewindAI-release#readme)
+
+## Sources
+
+- [Read the public snapshot notes](https://github.com/yuzhang-zhong/RewindAI-release/blob/19c91261d14552ca36ffebabb0bf9119153fa374/docs/RELEASE_NOTES.md)
+- [Inspect the campus simulator](https://github.com/yuzhang-zhong/RewindAI-release/blob/19c91261d14552ca36ffebabb0bf9119153fa374/Rewind-reigns/README.md)
+
+This is a public source snapshot. Standalone data stays in browser storage. The full external-model study flow has not been verified end to end.
