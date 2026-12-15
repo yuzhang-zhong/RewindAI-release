@@ -28,7 +28,7 @@ You play through a Reigns-style campus deck of social and academic trade-offs, r
 > [!NOTE]
 > **Public research source snapshot, not a hosted service.** All three apps and the optional graph service are included. Local builds, offline checks, and simulator Chromium flows pass in CI, while full live-provider study runs remain unverified and the legacy frontend toolchain still carries known build-tool advisories. This release carries [no repository-wide license grant](NOTICE.md).
 
-[Can you edit what an AI clone assumes about you?](https://yuzhang-zhong.github.io/RewindAI-release/)
+[Explore the campus study](https://yuzhang-zhong.github.io/RewindAI-release/#exhibit) · [Try the preset deck](https://yuzhang-zhong.github.io/RewindAI-release/#start)
 
 [Can I try a campus choice without an interview?](https://yuzhang-zhong.github.io/RewindAI-release/#anonymous) Start Rewind-reigns locally and choose Anonymous start for the preset deck. It can show a decision trail without your life story. The full interview and external-model workflow is separate and has not been verified end to end.
 
