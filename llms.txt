@@ -15,3 +15,11 @@
 - [Inspect the campus simulator](https://github.com/yuzhang-zhong/RewindAI-release/blob/19c91261d14552ca36ffebabb0bf9119153fa374/Rewind-reigns/README.md)
 
 This is a public source snapshot. Standalone data stays in browser storage. The full external-model study flow has not been verified end to end.
+
+## Revisiting one campus decision
+
+- [What can a person revise about an AI clone?](https://yuzhang-zhong.github.io/RewindAI-release/#revision)
+- [How does the relationship graph help?](https://yuzhang-zhong.github.io/RewindAI-release/#relationships)
+- [Which UIST 2026 project is this?](https://yuzhang-zhong.github.io/RewindAI-release/#poster)
+- [Can I try a campus choice without an interview?](https://yuzhang-zhong.github.io/RewindAI-release/#anonymous)
+- [How should I read agreement after a replay?](https://yuzhang-zhong.github.io/RewindAI-release/#replay)
