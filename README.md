@@ -21,7 +21,7 @@ Most AI personas hide their assumptions inside prompts you never see. RewindAI a
 You play through Reigns-style campus trade-offs, review your decision trail alongside the clone, and replay a second run to see what shifts. Throughout the experience, the clone is treated as a **revisable hypothesis**, not a verdict on who you are. Interviews supply autobiographical context and simulation traces offer tentative behavioral signals, while you keep control over correcting anything that feels off.
 
 <a id="inside-the-simulator"></a>
-![Actual campus-simulation run report showing synthetic choices, outcomes and resource changes](images/simulation-run-report.png)
+<a href="images/simulation-run-report.png"><img src="images/simulation-run-report.png" width="455" alt="Actual campus-simulation run report showing synthetic choices, outcomes and resource changes" /></a>
 
 *Desktop screenshot captured from the [passing Chromium regression run](https://github.com/yuzhang-zhong/RewindAI-release/actions/runs/39393270281) using synthetic inputs and the preset deck. No participant data or live model output appears here.*
 
@@ -110,9 +110,9 @@ Offline checks recorded on **2026-10-20** pass across [all three CI jobs](https:
 <details>
 <summary>Architecture diagrams</summary>
 
-![Full RewindAI architecture: cockpit, autobiographical grounding, simulation, reflection and study summaries](images/rewindai_framework_architecture_designed.png)
+<a href="images/rewindai_framework_architecture_designed.png"><img src="images/rewindai_framework_architecture_designed.png" width="512" alt="Full RewindAI architecture: cockpit, autobiographical grounding, simulation, reflection and study summaries" /></a>
 
-![RewindAI agent-grounded graph framework: stories and traces become inspectable models and a reflection loop](images/rewindai_agent_graph_framework_compact.png)
+<a href="images/rewindai_agent_graph_framework_compact.png"><img src="images/rewindai_agent_graph_framework_compact.png" width="538" alt="RewindAI agent-grounded graph framework: stories and traces become inspectable models and a reflection loop" /></a>
 
 *Conceptual research diagram, not an app screenshot or a claim of validated prediction accuracy.*
 

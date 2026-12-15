@@ -21,7 +21,7 @@ Yuzhang Zhong · Min Kim · Rangjiacheng Lu
 你可以在类《王权》的校园卡牌里经历选课、社团和人际取舍，对照自己的决策轨迹和分身反馈反思第一轮，再试一次第二轮看自己的判断有没有变化。系统里的分身是一份**随时可以推翻和改写的假设**，而不是对你这个人的定论。访谈记录提供经历背景，模拟轨迹给出初步的行为信号，觉得哪里不准确随时可以自己改。
 
 <a id="inside-the-simulator"></a>
-![校园模拟的实际运行报告，展示合成测试中的选择、结果和资源变化](images/simulation-run-report.png)
+<a href="images/simulation-run-report.png"><img src="images/simulation-run-report.png" width="455" alt="校园模拟的实际运行报告，展示合成测试中的选择、结果和资源变化" /></a>
 
 *桌面端实机截图，采自[通过的 Chromium 回归测试](https://github.com/yuzhang-zhong/RewindAI-release/actions/runs/39393270281)，使用合成测试数据与预设卡组，不含真实参与者数据或实时模型输出。*
 
@@ -114,9 +114,9 @@ cd Rewind-reigns && npm ci && npm run dev
 <details>
 <summary>架构图</summary>
 
-![RewindAI 完整架构：工作台、自传性依据、模拟、反思和研究汇总](images/rewindai_framework_architecture_designed.png)
+<a href="images/rewindai_framework_architecture_designed.png"><img src="images/rewindai_framework_architecture_designed.png" width="512" alt="RewindAI 完整架构：工作台、自传性依据、模拟、反思和研究汇总" /></a>
 
-![RewindAI 基于智能体的图谱框架：个人故事与轨迹转化为可检查的模型，并形成反思循环](images/rewindai_agent_graph_framework_compact.png)
+<a href="images/rewindai_agent_graph_framework_compact.png"><img src="images/rewindai_agent_graph_framework_compact.png" width="538" alt="RewindAI 基于智能体的图谱框架：个人故事与轨迹转化为可检查的模型，并形成反思循环" /></a>
 
 *概念研究框架图，非界面截图，也不代表预测准确度已经过实证检验。*
 
