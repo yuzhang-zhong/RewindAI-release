@@ -30,6 +30,8 @@ Yuzhang Zhong · Min Kim · Rangjiacheng Lu
 
 [AI 分身怎样让人检查和修改它对自己的理解？](https://yuzhang-zhong.github.io/RewindAI-release/zh/)
 
+[不提交人生访谈也能体验吗？](https://yuzhang-zhong.github.io/RewindAI-release/zh/#anonymous) 本地启动 Rewind-reigns，选 Anonymous start 进入预设题组，可直接查看决策轨迹。完整访谈与外部模型流程独立，尚未端到端验证。
+
 <a id="how-the-experience-works"></a>
 ## 体验如何展开
 

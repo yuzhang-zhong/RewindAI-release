@@ -30,6 +30,8 @@ You play through Reigns-style campus trade-offs, review your decision trail alon
 
 [Can you edit what an AI clone assumes about you?](https://yuzhang-zhong.github.io/RewindAI-release/)
 
+[Can I try a campus choice without an interview?](https://yuzhang-zhong.github.io/RewindAI-release/#anonymous) Start Rewind-reigns locally and choose Anonymous start for the preset deck. It can show a decision trail without your life story. The full interview and external-model workflow is separate and has not been verified end to end.
+
 ## How the experience works
 
 1. **Tell your story.** A natural-language interview walks through turning points, uncertainty, close relationships, and hard trade-offs.

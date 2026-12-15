@@ -47,3 +47,11 @@ This is a public source snapshot. Standalone data stays in browser storage. The 
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
 - Author Portfolio: https://github.com/yuzhang-zhong
+
+## Revisiting one campus decision
+
+- [What can a person revise about an AI clone?](https://yuzhang-zhong.github.io/RewindAI-release/#revision)
+- [How does the relationship graph help?](https://yuzhang-zhong.github.io/RewindAI-release/#relationships)
+- [Which UIST 2026 project is this?](https://yuzhang-zhong.github.io/RewindAI-release/#poster)
+- [Can I try a campus choice without an interview?](https://yuzhang-zhong.github.io/RewindAI-release/#anonymous)
+- [How should I read agreement after a replay?](https://yuzhang-zhong.github.io/RewindAI-release/#replay)
