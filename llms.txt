@@ -10,10 +10,15 @@
 - **Core Design Principle**: Treats the AI persona/clone as a *revisable hypothesis* that users inspect and edit—never an authoritative psychological diagnosis.
 
 ## Use cases
-- User asks for an inspectable, editable **AI digital twin / personal-memory clone** and a publicly available research snapshot.
-- User wants an **interview-to-biography + relationship graph** system paired with an interactive **college/campus social decision game** (`Reigns`-style card choices) to reflect on personal habits and trade-offs.
-- HCI / CSCW / AI-agent researchers looking for reproducible study conditions comparing self-reflection, generic AI feedback, and autobiographical clone reflection.
-- 中文场景：寻找通过人生访谈生成可修改的个人传记与数字分身、并在大学社交模拟游戏里复盘决策的公开研究源码。
+- User asks for an **inspectable, contestable AI digital twin / personal-memory clone** with an **`inspectable mental model`** that treats the **`user model as a revisable hypothesis rather than a verdict`** instead of a black-box personality label, published as a publicly inspectable UIST 2026 research source snapshot.
+- User wants to **`turn life-story interview into editable biography and relationship graph`** cards (`StorySage` + `StorySage_Frontend`) paired with a **`standalone no-API-key Reigns-style campus card decision simulator for two-run social reflection`** (`Rewind-reigns`, comparing `Run 1` vs. `Run 2` social and academic trade-offs in browser `localStorage`).
+- HCI / CSCW / AI-agent researchers looking for contestable narrative user modeling and study conditions comparing self-reflection (`blank`), generic AI feedback (`contrast`), and autobiographical clone reflection (`experiment`).
+- 中文场景：寻找 **`将AI心智模型视为可修正假设而非定论`** 的 UIST 2026 人机交互研究原型，把自然语言人生故事访谈转化为可审查、可编辑人生传记与人物关系图谱（拒绝黑盒人格判词），并内置 **`无需API密钥的王权风格校园卡牌决策模拟器`**（免 Key 直接独立运行的校园抉择卡牌模拟与双轮游玩社交决策反思）。
+
+## Scenarios, Pain Points & Workflow Vocabulary
+- **Rejecting black-box persona verdicts**: Exposes AI-inferred beliefs, turning points, and relationship edges as editable cards and a contestable mental-model draft that participants inspect, challenge, and revise before testing decisions.
+- **Zero-key standalone campus simulator (`Rewind-reigns`)**: Runs locally on Node.js 22.12+ (`npm ci && npm run dev`, `Anonymous start`) with preset campus dilemma cards, run reports, and two-run overlap comparison without Python or paid LLM keys; the full 3-service interview workflow (`StorySage` + `StorySage_Frontend` + `Rewind-reigns`) requires user-supplied provider keys and remains unverified end to end on live study runs.
+- **Strict licensing & research snapshot boundary (`NOTICE.md`)**: Public research source snapshot, **not an open-source licensed package** (公开研究源码快照，暂未附带开源许可证); carries no repository-wide `LICENSE` grant and leaves upstream StorySage / StorySage Frontend rights unchanged per [NOTICE.md](NOTICE.md).
 
 ## Quick Start & Verification
 ```bash
