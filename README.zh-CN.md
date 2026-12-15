@@ -28,6 +28,8 @@ Yuzhang Zhong · Min Kim · Rangjiacheng Lu
 > [!NOTE]
 > **公开研究源码快照，非托管服务。** 仓库包含全部三个应用及可选图谱服务。本地构建、离线检查与模拟器 Chromium 流程均在 CI 中通过，但尚未验证接真实外部模型提供方的完整研究端到端流程，且旧版前端工具链仍带有已知安全通告。本仓库[未授予仓库级统一许可](NOTICE.md)。
 
+[AI 分身怎样让人检查和修改它对自己的理解？](https://yuzhang-zhong.github.io/RewindAI-release/zh/)
+
 <a id="how-the-experience-works"></a>
 ## 体验如何展开
 

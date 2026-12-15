@@ -28,6 +28,8 @@ You play through Reigns-style campus trade-offs, review your decision trail alon
 > [!NOTE]
 > **Public research source snapshot, not a hosted service.** All three apps and the optional graph service are included. Local builds, offline checks, and simulator Chromium flows pass in CI, while full live-provider study runs remain unverified and the legacy frontend toolchain still carries known build-tool advisories. This release carries [no repository-wide license grant](NOTICE.md).
 
+[Can you edit what an AI clone assumes about you?](https://yuzhang-zhong.github.io/RewindAI-release/)
+
 ## How the experience works
 
 1. **Tell your story.** A natural-language interview walks through turning points, uncertainty, close relationships, and hard trade-offs.
