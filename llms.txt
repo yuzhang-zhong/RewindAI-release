@@ -1,7 +1,16 @@
 # RewindAI
 
-> RewindAI is a UIST 2026 poster research prototype. It turns life-story interviews into an editable biography, relationship graph and mental model, then uses a campus simulation to support reflection on social choices.
+> Try the preset campus deck in RewindAI without a model key. Explore how its research prototype uses editable autobiographical AI profiles to reflect on social decisions.
 > RewindAI 是 UIST 2026 海报研究原型。它根据人生访谈起草个人传记、关系图谱和心智模型，允许本人检查与修订，再通过校园情境模拟回看自己的社交选择。
+
+## Getting started
+
+- [Try a campus decision without an AI key](https://yuzhang-zhong.github.io/RewindAI-release/#start)
+- [Full research setup](https://github.com/yuzhang-zhong/RewindAI-release#quick-start)
+
+Use Node.js 22.12+ and npm. From the repository root, start the preset deck, then open http://127.0.0.1:5174 and choose Anonymous start.
+
+Use fictional details. Review the choices in your run report. The interview and editable AI profile require a separate backend and your own model access.
 
 ## Guides
 
