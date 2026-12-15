@@ -18,11 +18,11 @@ This is a public source snapshot. Standalone data stays in browser storage. The 
 
 ## Revisiting one campus decision
 
-- [What can a person revise about an AI clone?](https://yuzhang-zhong.github.io/RewindAI-release/#revision)
-- [How does the relationship graph help?](https://yuzhang-zhong.github.io/RewindAI-release/#relationships)
-- [Which UIST 2026 project is this?](https://yuzhang-zhong.github.io/RewindAI-release/#poster)
-- [Can I try a campus choice without an interview?](https://yuzhang-zhong.github.io/RewindAI-release/#anonymous)
-- [How should I read agreement after a replay?](https://yuzhang-zhong.github.io/RewindAI-release/#replay)
+- [What can I correct if a personal AI gets my history wrong?](https://yuzhang-zhong.github.io/RewindAI-release/#revision)
+- [How can I trace a relationship assumption back to an interview?](https://yuzhang-zhong.github.io/RewindAI-release/#relationships)
+- [Which HCI project uses a story to reflect on friendship choices?](https://yuzhang-zhong.github.io/RewindAI-release/#poster)
+- [Can I try a campus choice without uploading an interview?](https://yuzhang-zhong.github.io/RewindAI-release/#anonymous)
+- [What does matching a simulated choice actually measure?](https://yuzhang-zhong.github.io/RewindAI-release/#replay)
 
 ## Interactive example
 
