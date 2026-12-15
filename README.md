@@ -16,9 +16,9 @@ Yuzhang Zhong · Min Kim · Rangjiacheng Lu
 
 </div>
 
-Most AI personas hide their assumptions inside prompts you never see. RewindAI asks a different question: what happens when a life-story interview becomes an editable biography, a relationship map, and a plain-language mental model that you can actually inspect and fix, and you then test your own social decisions inside a shared campus simulation?
+Most AI personas hide their assumptions inside prompts you never see. RewindAI explores an inspectable and revisable autobiographical AI clone, or editable life-story digital twin: a life-story interview becomes an editable biography, a relationship graph, and a plain-language mental model that you can inspect and fix before testing your own social decisions inside a shared campus simulation.
 
-You play through Reigns-style campus trade-offs, review your decision trail alongside the clone, and replay a second run to see what shifts. Throughout the experience, the clone is treated as a **revisable hypothesis**, not a verdict on who you are. Interviews supply autobiographical context and simulation traces offer tentative behavioral signals, while you keep control over correcting anything that feels off.
+You play through a Reigns-style campus deck of social and academic trade-offs, review your decision trail alongside the clone, and replay a second run to see what shifts. Throughout the experience, the clone is treated as a **revisable hypothesis**, not a verdict on who you are. Interviews supply autobiographical context and simulation traces offer tentative behavioral signals, while you keep control over correcting anything that feels off.
 
 <a id="inside-the-simulator"></a>
 <a href="images/simulation-run-report.png"><img src="images/simulation-run-report.png" width="455" alt="Actual campus-simulation run report showing synthetic choices, outcomes and resource changes" /></a>
@@ -142,6 +142,18 @@ Run the offline checks locally (`StorySage`: `pytest tests/utils tests/biography
 ## Provenance and acknowledgments
 
 RewindAI builds on [StorySage](https://github.com/ShayanTalaei/StorySage) and [StorySage Frontend](https://github.com/Hello-Imagine/StorySage_Frontend). Prepared from the [public anonymous-review snapshot](https://github.com/yuzhang-zhong/rewindai-anonymous-release/tree/63d1e7ef43e1aae3783050c884d04bcf6f5fc2a3). Because the original snapshot carried no repository-level license, this release adds none and leaves upstream rights unchanged (see [NOTICE.md](NOTICE.md)).
+
+<details>
+<summary>中文速览与常见场景 · Chinese overview</summary>
+
+RewindAI（UIST 2026 Poster）是一个围绕可检查、可修订 AI 数字分身开展社交决策复盘的人机交互研究原型。
+
+- **人生访谈生成可编辑画像**：将自然语言人生访谈整理为可编辑传记、关系图谱与通俗心智模型，把分身视为用户随时可修订的假设，而非定性结论。
+- **校园决策模拟与两轮对照**：内置无需模型密钥即可本地运行的类《王权》（Reigns-style）预设卡组校园决策模拟，支持结合运行报告与分身视角进行两轮决策复盘对比。
+
+完整架构、本地运行步骤与权利边界说明见 [简体中文文档 (`README.zh-CN.md`)](README.zh-CN.md) 与 [`NOTICE.md`](NOTICE.md)。
+
+</details>
 
 ## Related projects
 
