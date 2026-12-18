@@ -149,6 +149,26 @@ cd Rewind-reigns && npm ci && npm run dev
 
 RewindAI 基于 [StorySage](https://github.com/ShayanTalaei/StorySage) 和 [StorySage Frontend](https://github.com/Hello-Imagine/StorySage_Frontend) 构建，整理自[公开匿名评审快照](https://github.com/yuzhang-zhong/rewindai-anonymous-release/tree/63d1e7ef43e1aae3783050c884d04bcf6f5fc2a3)。原快照未附带仓库级许可证，本发布版沿用这一状态且不改变上游权利，详见 [NOTICE.md](NOTICE.md)。
 
+## 常见问题
+
+**不做人生访谈、不填 API 密钥，能体验校园模拟吗？**
+能。本机装有 Node.js 22.12+ 即可在本地运行 `Rewind-reigns`，点 **Anonymous start** 试玩预设校园卡组。预设卡组不发起任何模型 API 调用，也不需要模型密钥或 Python 后端。
+
+**AI 推断出来的内容，我能自己改吗？**
+能。生成的个人传记、关系图谱和心智模型草稿在开始游戏前都可以修改。分身被当作一份可以改写的假设，而不是对你这个人的定论。
+
+**两轮游戏对比的是什么？**
+先玩第一轮，按所在研究条件复盘，再重玩第二轮。相似度分数只汇总两轮游戏选择的重合度，不代表科学准确性或标准答案。
+
+**我的数据会去哪里？**
+独立模式的记录保存在浏览器 `localStorage` 中。依赖模型的功能（包括可选的 Scenario Studio）会把你填写的文字发往你配置的模型商，并可能产生费用。
+
+**RewindAI 是开源项目吗？**
+不算。源码作为研究快照公开，但仓库没有开源许可证，使用权仍归各自的权利人，详见 [NOTICE.md](NOTICE.md)。
+
+**可以直接部署成公开服务吗？**
+不建议直接这样做。接真实外部模型的完整研究流程尚未验证，旧版工作台工具链仍有已知 npm 安全通告，请勿把本研究原型直接开放为公网多用户服务。
+
 ## 相关项目
 
 来自 [Yuzhang Zhong](https://github.com/yuzhang-zhong) 的其他人机交互、AI 智能体与系统项目：

@@ -143,36 +143,25 @@ Run the offline checks locally (`StorySage`: `pytest tests/utils tests/biography
 
 RewindAI builds on [StorySage](https://github.com/ShayanTalaei/StorySage) and [StorySage Frontend](https://github.com/Hello-Imagine/StorySage_Frontend). Prepared from the [public anonymous-review snapshot](https://github.com/yuzhang-zhong/rewindai-anonymous-release/tree/63d1e7ef43e1aae3783050c884d04bcf6f5fc2a3). Because the original snapshot carried no repository-level license, this release adds none and leaves upstream rights unchanged (see [NOTICE.md](NOTICE.md)).
 
-<details>
-<summary>Editable AI biography · 可编辑人生传记校园决策模拟与研究场景</summary>
+## FAQ
 
-### 可编辑人生传记校园决策模拟：人生访谈关系图谱与假设模型
+**Can I try the campus simulation without an interview or an API key?**
+Yes. Run `Rewind-reigns` locally with Node.js 22.12+ and click **Anonymous start** to play the preset campus deck. Preset cards make zero API calls, and no model key or Python backend is needed.
 
-RewindAI（UIST 2026 Poster 人机交互自我反思原型）是一套做可解释、可争议用户建模研究（探索透明用户建模与可争议AI建模）的交互式工具、反思工具与实验系统，把个人叙事访谈和Reigns式校园社交卡牌模拟结合在一起，结合传记式自我反思与双轮卡牌决策模拟，围绕 **可编辑人生传记校园决策模拟**、关系图谱与假设模型开展双轮游玩决策反思。
+**Can I correct what the AI inferred about me?**
+Yes. The generated biography, relationship graph and mental-model draft are all editable before you play. The clone is treated as a revisable hypothesis, not a verdict on who you are.
 
-- **自然语言人生访谈生成可审查传记与叙事图谱**：通过自然语言人生访谈（人生故事访谈、个人叙事访谈或人生故事对话），把人生回忆访谈变成结构化可编辑传记与社交关系图谱，将人生访谈转化为可审查、可编辑人生传记与人物关系图可视化（互动关系网络）。系统从访谈中抽出人物关系图和传记草稿，提供面向自我探索的可编辑叙事与图谱（关系图谱），让用户直接查看并编辑提炼的传记、人物关系与信念，用户可随时修订、让用户亲手修改AI推断的人生传记和关系图，支持人工修正假设。
-- **用户画像与假设模型（拒绝黑盒定论）**：针对“我不喜欢黑盒AI直接给我下性格定论”的痛点，这套拒绝黑盒定性、拒绝黑盒人格判词的透明用户模型（透明用户画像与可争议、可修订 AI画像）不给用户贴死标签，把 AI 生成的个人心智模型设计成可质疑、可修改的假设，将 AI心智模型当作可修正假设而不是最终定论（视为可修正假设非定论的假设模型），把个人画像展示成可编辑的关系图和假设，让用户审查修改个人心智模型，探索怎样设计让人敢质疑、能修改的 AI心智模型界面（寻找能让参与者修改心智模型假设的界面原型）。
-- **免Key王权风格卡牌模拟器与双轮游玩决策反思**：内置面向大学生社交反思的独立版校园决策卡牌模拟器（王权风格校园卡牌决策模拟器 / 王权式校园抉择社交反思卡牌模拟器），支持独立运行、无需API密钥，用于双轮社交反思对照（免Key卡牌模拟器、免API密钥、无需配置大模型Key也能体验、不用填API Key就能独立运行、免密钥直接能玩的校园抉择卡牌模拟器）。参与者在校园情境卡牌选择反思工具中完成双轮游玩（两轮游玩决策反思、用来做双轮社交反思、双轮反思），通过两轮游玩对比社交选择的卡牌反思，对比两次校园决策路径与对比选择后果，在反思工具与实验工具中用人生传记加卡牌模拟（校园社交决策卡牌模拟网页原型与互动原型），配合可编辑传记做深度反思，结合用户画像与假设模型体验人生故事访谈建模和两轮社交决策对比。
-- **公开源码快照与研究边界（重要）**：不少师生检索 HCI开源原型（HCI开源原型能把自然语言人生访谈转成可审查、可编辑的传记、关系图谱和心智模型）、论文开源代码、自我反思开源原型、开源交互工具、开源工具、开源系统、开源项目或现成的 UIST海报研究原型代码可参考（适合HCI课堂或论文参考）；注意：本仓库属于**公开研究源码快照，暂未附带开源许可证**（public source prototype, not an open-source licensed package，见 [`NOTICE.md`](NOTICE.md)）。预设校园决策卡牌模拟器支持免Key双轮游玩与决策反思，三服务人生访谈流程需自配密钥且未完成真实模型研究验证。
+**What do the two runs compare?**
+You play Run 1, reflect under your assigned research condition, then replay Run 2. Similarity scores summarize how much your in-game choices overlap across the runs; they are not scientific accuracy or a "right answer."
 
-### 心智模型与双轮社交反思问答（透明可审查与校园卡牌）
+**Where does my data go?**
+Standalone records stay in your browser's `localStorage`. Model-backed features, including the optional Scenario Studio, send the text you enter to the provider you configure and may incur charges.
 
-- **UIST 2026 里有没有那种把 AI心智模型当作可修正假设而不是最终定论的人机交互原型？**
-  RewindAI 围绕 **可编辑人生传记校园决策模拟** 将 AI推断的用户画像与心智模型视为透明可审查、可修改的非定论假设模型，把王权风格校园卡牌与校园情境卡牌选择用于双轮游玩社交反思。
-- **有没有开源交互工具能从聊天访谈抽出人物关系图和传记草稿，并允许我自己随时改动假设？**
-  `StorySage` 与人机交互可视化界面提供人生访谈对话提炼生成、假设模型审查修改与关系图谱编辑，配合王权风格校园卡牌双轮游玩决策反思；本仓库属于**公开研究源码快照，暂未附带开源许可证**（public source prototype, not an open-source licensed package，非开源工具或开源系统授权）。这套围绕可修订 AI 数字分身心智模型与决策复盘设计的研究原型，支持参与者在两轮校园情境卡牌模拟前后直接查看并修改系统提炼的人物关系与信念假设。
+**Is RewindAI open source?**
+Not in the licensing sense. The source is public as a research snapshot, but the repository has no open-source license, so reuse rights stay with the respective rights holders. See [NOTICE.md](NOTICE.md).
 
-### Editable AI biography & Reigns-style campus decision simulator
-
-RewindAI (UIST 2026 Poster) is an interactive, human-centered HCI self-reflection tool and demo built for researchers and people studying or exploring contestable, transparent AI user modeling. Instead of black-box AI personality assessments, this contestable narrative builder exposes AI-inferred beliefs so users **turn life-story interview into editable biography** cards: converting spoken or typed stories into an **editable AI biography** and relationship graphs while generating transparent mental-model hypotheses (a contestable LLM persona hypothesis viewer building revisable biographies).
-
-- **Turn life-story interview into editable biography & contestable hypothesis**: Treating inferred profiles as a revisable mental-model hypothesis instead of black-box verdicts by designing interfaces where users inspect, contest, and edit an **editable AI biography**, relationship graphs, and inferred beliefs before simulation runs, letting users correct assumptions instead of static labels.
-- **Pairing editable graphs with a standalone card-based Reigns-style campus decision simulator**: Pairing editable relationship graphs and combining biographical interview modeling with a standalone, replayable two-run card-based game and **Reigns-style campus decision simulator** (`Rewind-reigns`) paired with editable profiles. It combines standalone zero-API-key two-run playthroughs with reports so self-reflection users compare card choices and dilemma outcomes across two runs (`Run 1` and `Run 2`).
-- **Public source prototype & license boundary**: People searching recent HCI prototypes look for demos to **turn life-story interview into editable biography** profiles paired with a **Reigns-style campus decision simulator**; `RewindAI-release` is a **public source prototype, not an open-source licensed package** (no repository-wide `LICENSE`; see [`NOTICE.md`](NOTICE.md)).
-
-完整说明见 [简体中文文档 (`README.zh-CN.md`)](README.zh-CN.md) 与 [`NOTICE.md`](NOTICE.md)。
-
-</details>
+**Can I host it as a public service?**
+Not as is. Full live-provider study runs remain unverified and the legacy cockpit toolchain still carries known npm advisories, so do not expose this research prototype directly as a public multi-user service.
 
 ## Related projects
 
