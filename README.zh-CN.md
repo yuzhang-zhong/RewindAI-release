@@ -161,7 +161,9 @@ RewindAI 基于 [StorySage](https://github.com/ShayanTalaei/StorySage) 和 [Stor
 先玩第一轮，按所在研究条件复盘，再重玩第二轮。相似度分数只汇总两轮游戏选择的重合度，不代表科学准确性或标准答案。
 
 **我的数据会去哪里？**
-独立模式的记录保存在浏览器 `localStorage` 中。依赖模型的功能（包括可选的 Scenario Studio）会把你填写的文字发往你配置的模型商，并可能产生费用。
+独立模拟器的记录保存在浏览器 `localStorage` 中。完整本地版里，StorySage 后端会把账号、访谈、传记和记忆库存在你自己的机器上：`DATABASE_URL` 指定的数据库（默认是 `StorySage/data/` 下的 SQLite）和 `DATA_DIR` 下的文件。
+
+依赖模型的功能会把你填写的文字发往你配置的模型商，并可能产生费用。Scenario Studio 还会把你在里面填的 API 密钥经本地 Rewind-reigns 服务器发给该模型商；密钥只用于这次请求，不会保存。
 
 **RewindAI 是开源项目吗？**
 不算。源码作为研究快照公开，但仓库没有开源许可证，使用权仍归各自的权利人，详见 [NOTICE.md](NOTICE.md)。
