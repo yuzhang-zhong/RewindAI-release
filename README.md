@@ -158,7 +158,7 @@ You play Run 1, reflect under your assigned research condition, then replay Run 
 Standalone records stay in your browser's `localStorage`. Model-backed features, including the optional Scenario Studio, send the text you enter to the provider you configure and may incur charges.
 
 **Is RewindAI open source?**
-It is a public research source snapshot, and this release carries no repository-wide license grant. The original snapshot had no repository-level license, so none is added and upstream rights stay unchanged; see [NOTICE.md](NOTICE.md).
+Not in the licensing sense. The source is public as a research snapshot, but the repository has no open-source license, so reuse rights stay with the respective rights holders. See [NOTICE.md](NOTICE.md).
 
 **Can I host it as a public service?**
 Not as is. Full live-provider study runs remain unverified and the legacy cockpit toolchain still carries known npm advisories, so do not expose this research prototype directly as a public multi-user service.
