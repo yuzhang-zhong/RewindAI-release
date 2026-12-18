@@ -155,7 +155,9 @@ Yes. The generated biography, relationship graph and mental-model draft are all 
 You play Run 1, reflect under your assigned research condition, then replay Run 2. Similarity scores summarize how much your in-game choices overlap across the runs; they are not scientific accuracy or a "right answer."
 
 **Where does my data go?**
-Standalone records stay in your browser's `localStorage`. Model-backed features, including the optional Scenario Studio, send the text you enter to the provider you configure and may incur charges.
+In the standalone simulator, records stay in your browser's `localStorage`. In the full local stack, the StorySage backend stores accounts, interviews, biographies and memory banks on your machine: in the database set by `DATABASE_URL` (SQLite under `StorySage/data/` by default) and in files under `DATA_DIR`.
+
+Model-backed features send the text you enter to the provider you configure and may incur charges. Scenario Studio also sends the API key you type into it, through the local Rewind-reigns server, to that provider; the key is used for that request and is not saved.
 
 **Is RewindAI open source?**
 Not in the licensing sense. The source is public as a research snapshot, but the repository has no open-source license, so reuse rights stay with the respective rights holders. See [NOTICE.md](NOTICE.md).
